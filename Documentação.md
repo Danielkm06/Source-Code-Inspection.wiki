@@ -5,12 +5,14 @@ máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante t
 sua operação. <br>
 **1.1 Catálogo dos Atores**
 <table>
-<th>
-<td>Ator</td>
-<td>Descrição</td>
+<th>Ator</th>
+<th>Descrição</th>
 </th>
 <tr>
 <td>Cliente</td>
 <td>Usuario da maquina de vender bilhetes</td>
 </tr>
 </table>
+**1.2 Diagrama dos Casos de Uso**
+**1.3 Especificação dos Casos de Uso**
+****
