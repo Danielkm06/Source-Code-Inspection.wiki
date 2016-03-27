@@ -1,8 +1,6 @@
 **1. Engenharia de Requisitos** <br>
 As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem
-um bilhete quando um cliente insere a quantia correta para pagar a passagem. As
-máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda
-sua operação. <br>
+um bilhete quando um cliente insere a quantia correta para pagar a passagem. As maquinas mantem uma soma total da quantidade de dinheiro que foi coletada durante a operação de cada cliente, possibilitando assim verificar a necessidade de troco.  <br>
 **1.1 Catálogo dos Atores**
 <table>
 <th>Ator</th>
@@ -23,11 +21,11 @@ sua operação. <br>
 <tr><th>Atores</th> <td>Cliente</td></tr>
 <tr><th>Sumário</th> <td>Uma quantia de dinheiro é inserida na máquina.<br> É importante
 ressaltar que essa quantia sempre é <br>representada por uma única
-nota de papel-moeda.</td></tr>
+nota de papel-moeda por vez.</td></tr>
 <tr><th>Complexidade</th> <td>Médio</td></tr>
 <tr><th>Regras de Negócio</th> <td>N/D</td></tr>
 <tr><th>Pré-condições</th><td> N/D</td></tr>
-<tr><th>Pós-condição</th> <td>O valor inserido é adicionado ao saldo total disponível.</td></tr>
+<tr><th>Pós-condição</th> <td> A maquina irá somar o valor inserido pelo cliente<br> ainda não considerando se o mesmo irá<br> solicitar alguma forma de troco.</td></tr>
 <tr><th>Pontos de Inclusão</th><td> N/D</td></tr>
 <tr><th>Pontos de Extensão</th> <td>N/D</td></tr>
 </table><br>
