@@ -14,6 +14,6 @@ sua operação. <br>
 </tr>
 </table>
 **1.2 Diagrama dos Casos de Uso**
-![]([[https://github.com/Danielkm06/Source-Code-Inspection/blob/master/img/CasoDeUso.jpg|alt=Caso De Uso]])
+![]([[https://github.com/Danielkm06/Source-Code-Inspection/blob/master/img/CasoDeUso.jpg]])
 **1.3 Especificação dos Casos de Uso**
 ****
