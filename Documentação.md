@@ -61,7 +61,7 @@ nota de papel-moeda é inválida.
 <tr><td></td><td>4. Volta ao passo 6 do Fluxo Principal.</td></tr>
 </table><br>
 
-**1.3.2 CSU02 – Solicitar bilhete**
+<b>1.3.2 CSU02 – Solicitar bilhete</b>
 
 <table>
 <tr><th>Identificador</th><td>CSU02</td></tr>
@@ -98,7 +98,7 @@ insuficiente.</td></tr>
 </td></tr>
 </table><br>
 
-**1.3.2 CSU03 – Solicitar troco**
+<b>1.3.2 CSU03 – Solicitar troco</b>
 
 <table>
 <tr><th>Identificador</th><td> CSU03</td></tr>
@@ -113,10 +113,49 @@ nota de papel-moeda.</td></tr>
 disponível é zerado.</td></tr>
 <tr><th>Pontos de Inclusão</th><td> N/D</td></tr>
 <tr><th>Pontos de Extensão</th><td> N/D</td></tr>
+</table><br>
+
+<table>
+<tr><th colspan="2">Fluxo Principal</th></tr>
+<tr><th>Ações do Ator</th><th> Ações do Sistema</th></tr>
+<tr><td>1. O Cliente solicita devolução do saldo<br>
+restante como troco.</td><td></td></tr>
+<tr><td></td><td>2. O Sistema verifica o saldo e devolve a<br>
+quantidade do saldo em notas de papelmoeda.</td></tr>
+<tr><td></td><td>3. O Sistema zera o valor do saldo.</td></tr>
+<tr><td></td><td>4. O sistema informa o saldo atual. Caso<br>
+de Uso é encerrado.</td></tr>
 </table>
 
-
-
-
-
-
+<b>1.4 Protótipos
+<br>
+1.4.1 Tela principal
+<br>
+![](https://github.com/Danielkm06/Source-Code-Inspection/blob/master/img/TelaPrincipal.jpg)
+<br>
+2 Projeto Orientado a Objetos
+<br>
+2.1 Diagrama de Classes Principal
+<br>
+![](https://github.com/Danielkm06/Source-Code-Inspection/blob/master/img/DiagramaClasse.jpg)
+<br>
+2.2 Diagrama de Classes de interação
+<br>
+![](https://github.com/Danielkm06/Source-Code-Inspection/blob/master/img/DiagramaInteração.jpg)
+<br>
+2.3 Diagrama de Seqüência – Inserir dinheiro
+<br>
+![](https://github.com/Danielkm06/Source-Code-Inspection/blob/master/img/SeqInserir.jpg)
+<br>
+2.4 Diagrama de Seqüência – Solicitar bilhete
+<br>
+![](https://github.com/Danielkm06/Source-Code-Inspection/blob/master/img/SeqSolicitar.jpg)
+<br>
+2.5 Diagrama de Seqüência – Solicitar troco
+<br>
+![](https://github.com/Danielkm06/Source-Code-Inspection/blob/master/img/SeqTroco.jpg)
+<br>
+</b>
+<br><br>
+É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
+de uso.
