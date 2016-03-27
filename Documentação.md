@@ -64,12 +64,56 @@ nota de papel-moeda é inválida.
 **1.3.2 CSU02 – Solicitar bilhete**
 
 <table>
-<tr><th></th><td></td></tr>
-<tr><th></th><td></td></tr>
-<tr><th></th><td></td></tr>
-<tr><th></th><td></td></tr>
+<tr><th>Identificador</th><td>CSU02</td></tr>
+<tr><th>Nome</th><td>Solicitar bilhete</td></tr>
+<tr><th>Atores</th><td>Cliente</td></tr>
+<tr><th>Sumário</th><td>Um único bilhete de transporte é impresso.</td></tr>
+<tr><th>Complexidade</th><td>Fácil</td></tr>
+<tr><th>Regras de Negócio</th><td>N/D</td></tr>
+<tr><th>Pré-condições </th><td>N/D</td></tr>
+<tr><th>Pós-condição </th><td>Um bilhete é impresso e seu valor é debitado<br> 
+do saldo disponível.</td></tr>
+<tr><th>Pontos de Inclusão </th><td>N/D</td></tr>
+<tr><th>Pontos de Extensão </th><td>N/D</td></tr>
 </table>
 
+<table>
+<tr><th colspan="2">Fluxo Principal</th></tr>
+<tr><th>Ações do Ator</th><th>Ações do Sistema</th></tr>
+<tr><td>1. O Cliente solicita impressão do bilhete<br>
+de transporte.</td><td></td></tr>
+<tr><td></td><td>2. O Sistema verifica o saldo e emite o<br>
+bilhete.</td></tr>
+<tr><td></td><td>3. O sistema informa o saldo atual. Caso<br>
+de Uso é encerrado.</td></tr>
+</table>
+
+<table>
+<tr><th colspan="2">Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.
+</th></tr>
+<tr><th>Ações do Ator</th><th>Ações do Sistema</th></tr>
+<tr><td></td><td>1. O Sistema informa que o saldo é<br>
+insuficiente.</td></tr>
+<tr><td></td><td>2. Volta ao passo 3 do Fluxo Principal.
+</td></tr>
+</table><br>
+
+**1.3.2 CSU03 – Solicitar troco**
+
+<table>
+<tr><th>Identificador</th><td> CSU03</td></tr>
+<tr><th>Nome</th><td> Solicitar troco</td></tr>
+<tr><th>Atores</th><td> Cliente</td></tr>
+<tr><th>Sumário </th><td>O troco é devolvido. Vale ressaltar que o troco também é em<br>
+nota de papel-moeda.</td></tr>
+<tr><th>Complexidade</th><td> Fácil</td></tr>
+<tr><th>Regras de Negócio </th><td>N/D</td></tr>
+<tr><th>Pré-condições </th><td>N/D</td></tr>
+<tr><th>Pós-condição</th><td> O valor em nota de papel-moeda é devolvido e o saldo<br>
+disponível é zerado.</td></tr>
+<tr><th>Pontos de Inclusão</th><td> N/D</td></tr>
+<tr><th>Pontos de Extensão</th><td> N/D</td></tr>
+</table>
 
 
 
