@@ -32,7 +32,7 @@ nota de papel-moeda por vez.</td></tr>
 <table>
 <tr><th colspan="2">Fluxo Principal</th></tr>
 <tr><th>Ações do Ator</th><th>Ações do Sistema</th></tr>
-<tr><td>1. O Cliente insere uma nota de papelmoeda.
+<tr><td>1. O Cliente insere uma nota de papelmoeda por vez.
 </td><td></td></tr>
 <tr><td></td><td>2. O Sistema mostra uma mensagem<br>
 informando para o Cliente aguardar<br>
